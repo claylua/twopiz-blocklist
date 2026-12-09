@@ -1,0 +1,34 @@
+name: update
+on:
+  repository_dispatch:
+    types: [build]
+  schedule:
+    - cron: "20 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: true
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - if: github.event_name == 'repository_dispatch'
+        run: sleep 540
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ secrets.SRC_REPO }}
+          ssh-key: ${{ secrets.SRC_KEY }}
+          path: src
+          persist-credentials: false
+      - run: python3 src/build.py --selftest >/dev/null && python3 src/build.py .
+      - run: |
+          rm -rf src
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add blocklist.txt blocklist.csv blocklist.nginx.map blocklist.ipset
+          git diff --cached --quiet && exit 0
+          git commit -q -m "blocklist: $(grep -vc '^#' blocklist.txt) IPs"
+          git push -q
