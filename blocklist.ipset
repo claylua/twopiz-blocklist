@@ -1,5 +1,5 @@
-# twopiz-blocklist: 12140 IPs - free to use
-# generated 2026-12-16T14:24:32Z - https://github.com/claylua/twopiz-blocklist - listed by mistake? open an issue
+# twopiz-blocklist: 12163 IPs - free to use
+# generated 2026-12-16T15:26:01Z - https://github.com/claylua/twopiz-blocklist - listed by mistake? open an issue
 create twopiz-blocklist hash:ip family inet maxelem 262144 -exist
 create twopiz-blocklist6 hash:ip family inet6 maxelem 262144 -exist
 add twopiz-blocklist 1.2.132.204 -exist
@@ -18,7 +18,6 @@ add twopiz-blocklist 1.24.16.29 -exist
 add twopiz-blocklist 1.24.16.40 -exist
 add twopiz-blocklist 1.24.16.130 -exist
 add twopiz-blocklist 1.24.16.141 -exist
-add twopiz-blocklist 1.24.16.170 -exist
 add twopiz-blocklist 1.24.16.243 -exist
 add twopiz-blocklist 1.27.233.117 -exist
 add twopiz-blocklist 1.34.18.176 -exist
@@ -192,11 +191,13 @@ add twopiz-blocklist 5.29.19.58 -exist
 add twopiz-blocklist 5.29.21.17 -exist
 add twopiz-blocklist 5.34.58.79 -exist
 add twopiz-blocklist 5.34.124.225 -exist
+add twopiz-blocklist 5.34.126.34 -exist
 add twopiz-blocklist 5.37.116.44 -exist
 add twopiz-blocklist 5.41.12.147 -exist
 add twopiz-blocklist 5.42.19.78 -exist
 add twopiz-blocklist 5.44.168.48 -exist
 add twopiz-blocklist 5.53.118.253 -exist
+add twopiz-blocklist 5.63.101.186 -exist
 add twopiz-blocklist 5.69.170.45 -exist
 add twopiz-blocklist 5.77.204.211 -exist
 add twopiz-blocklist 5.83.213.62 -exist
@@ -297,7 +298,6 @@ add twopiz-blocklist 8.209.77.33 -exist
 add twopiz-blocklist 8.209.88.128 -exist
 add twopiz-blocklist 8.209.228.69 -exist
 add twopiz-blocklist 8.209.236.193 -exist
-add twopiz-blocklist 8.211.43.218 -exist
 add twopiz-blocklist 8.215.96.1 -exist
 add twopiz-blocklist 8.216.2.17 -exist
 add twopiz-blocklist 8.216.9.90 -exist
@@ -314,6 +314,7 @@ add twopiz-blocklist 9.154.194.17 -exist
 add twopiz-blocklist 9.160.165.218 -exist
 add twopiz-blocklist 9.170.51.79 -exist
 add twopiz-blocklist 9.234.11.110 -exist
+add twopiz-blocklist 9.234.23.18 -exist
 add twopiz-blocklist 9.234.40.89 -exist
 add twopiz-blocklist 9.234.42.210 -exist
 add twopiz-blocklist 9.234.43.13 -exist
@@ -351,6 +352,7 @@ add twopiz-blocklist 14.29.248.43 -exist
 add twopiz-blocklist 14.33.21.97 -exist
 add twopiz-blocklist 14.33.48.192 -exist
 add twopiz-blocklist 14.34.163.211 -exist
+add twopiz-blocklist 14.34.249.175 -exist
 add twopiz-blocklist 14.39.98.42 -exist
 add twopiz-blocklist 14.45.88.189 -exist
 add twopiz-blocklist 14.47.130.20 -exist
@@ -449,7 +451,6 @@ add twopiz-blocklist 18.97.5.116 -exist
 add twopiz-blocklist 18.97.19.129 -exist
 add twopiz-blocklist 18.97.19.140 -exist
 add twopiz-blocklist 18.97.19.148 -exist
-add twopiz-blocklist 18.97.19.184 -exist
 add twopiz-blocklist 18.97.19.210 -exist
 add twopiz-blocklist 18.97.19.231 -exist
 add twopiz-blocklist 18.97.26.8 -exist
@@ -464,6 +465,7 @@ add twopiz-blocklist 18.176.152.196 -exist
 add twopiz-blocklist 18.183.129.84 -exist
 add twopiz-blocklist 18.188.134.51 -exist
 add twopiz-blocklist 18.188.221.102 -exist
+add twopiz-blocklist 18.191.69.170 -exist
 add twopiz-blocklist 18.191.84.177 -exist
 add twopiz-blocklist 18.204.17.58 -exist
 add twopiz-blocklist 18.207.226.101 -exist
@@ -539,10 +541,12 @@ add twopiz-blocklist 20.40.252.83 -exist
 add twopiz-blocklist 20.40.252.132 -exist
 add twopiz-blocklist 20.42.81.28 -exist
 add twopiz-blocklist 20.42.81.166 -exist
+add twopiz-blocklist 20.42.81.190 -exist
 add twopiz-blocklist 20.46.235.96 -exist
 add twopiz-blocklist 20.46.235.237 -exist
 add twopiz-blocklist 20.46.235.243 -exist
 add twopiz-blocklist 20.46.236.0 -exist
+add twopiz-blocklist 20.46.242.228 -exist
 add twopiz-blocklist 20.46.243.18 -exist
 add twopiz-blocklist 20.46.243.67 -exist
 add twopiz-blocklist 20.46.248.3 -exist
@@ -605,7 +609,6 @@ add twopiz-blocklist 20.65.170.225 -exist
 add twopiz-blocklist 20.65.170.227 -exist
 add twopiz-blocklist 20.65.170.250 -exist
 add twopiz-blocklist 20.65.171.36 -exist
-add twopiz-blocklist 20.65.171.52 -exist
 add twopiz-blocklist 20.65.171.69 -exist
 add twopiz-blocklist 20.65.171.78 -exist
 add twopiz-blocklist 20.65.178.19 -exist
@@ -634,7 +637,6 @@ add twopiz-blocklist 20.65.202.189 -exist
 add twopiz-blocklist 20.65.202.209 -exist
 add twopiz-blocklist 20.65.202.236 -exist
 add twopiz-blocklist 20.65.203.10 -exist
-add twopiz-blocklist 20.65.203.14 -exist
 add twopiz-blocklist 20.65.217.249 -exist
 add twopiz-blocklist 20.65.218.2 -exist
 add twopiz-blocklist 20.65.219.32 -exist
@@ -676,6 +678,7 @@ add twopiz-blocklist 20.83.36.11 -exist
 add twopiz-blocklist 20.83.36.20 -exist
 add twopiz-blocklist 20.83.42.144 -exist
 add twopiz-blocklist 20.83.42.255 -exist
+add twopiz-blocklist 20.83.44.118 -exist
 add twopiz-blocklist 20.83.44.180 -exist
 add twopiz-blocklist 20.83.45.16 -exist
 add twopiz-blocklist 20.83.51.72 -exist
@@ -707,6 +710,7 @@ add twopiz-blocklist 20.84.147.70 -exist
 add twopiz-blocklist 20.84.153.123 -exist
 add twopiz-blocklist 20.84.153.187 -exist
 add twopiz-blocklist 20.84.153.190 -exist
+add twopiz-blocklist 20.84.154.62 -exist
 add twopiz-blocklist 20.98.137.2 -exist
 add twopiz-blocklist 20.98.137.38 -exist
 add twopiz-blocklist 20.98.137.134 -exist
@@ -795,6 +799,7 @@ add twopiz-blocklist 20.127.219.98 -exist
 add twopiz-blocklist 20.127.219.119 -exist
 add twopiz-blocklist 20.127.236.35 -exist
 add twopiz-blocklist 20.150.193.89 -exist
+add twopiz-blocklist 20.150.193.92 -exist
 add twopiz-blocklist 20.150.193.100 -exist
 add twopiz-blocklist 20.150.194.114 -exist
 add twopiz-blocklist 20.150.194.210 -exist
@@ -805,6 +810,7 @@ add twopiz-blocklist 20.150.212.155 -exist
 add twopiz-blocklist 20.150.212.164 -exist
 add twopiz-blocklist 20.150.212.168 -exist
 add twopiz-blocklist 20.162.88.235 -exist
+add twopiz-blocklist 20.163.3.68 -exist
 add twopiz-blocklist 20.163.3.71 -exist
 add twopiz-blocklist 20.163.3.122 -exist
 add twopiz-blocklist 20.163.3.174 -exist
@@ -897,6 +903,7 @@ add twopiz-blocklist 23.115.37.29 -exist
 add twopiz-blocklist 23.124.153.27 -exist
 add twopiz-blocklist 23.175.50.52 -exist
 add twopiz-blocklist 23.234.72.58 -exist
+add twopiz-blocklist 23.239.4.194 -exist
 add twopiz-blocklist 23.239.21.160 -exist
 add twopiz-blocklist 23.254.128.152 -exist
 add twopiz-blocklist 24.6.116.202 -exist
@@ -961,7 +968,6 @@ add twopiz-blocklist 27.72.168.55 -exist
 add twopiz-blocklist 27.73.37.162 -exist
 add twopiz-blocklist 27.74.252.120 -exist
 add twopiz-blocklist 27.79.5.175 -exist
-add twopiz-blocklist 27.79.7.102 -exist
 add twopiz-blocklist 27.79.43.22 -exist
 add twopiz-blocklist 27.79.47.163 -exist
 add twopiz-blocklist 27.79.138.205 -exist
@@ -1022,6 +1028,7 @@ add twopiz-blocklist 31.14.254.83 -exist
 add twopiz-blocklist 31.14.254.85 -exist
 add twopiz-blocklist 31.14.254.95 -exist
 add twopiz-blocklist 31.14.254.97 -exist
+add twopiz-blocklist 31.14.254.98 -exist
 add twopiz-blocklist 31.14.254.112 -exist
 add twopiz-blocklist 31.14.254.113 -exist
 add twopiz-blocklist 31.14.254.115 -exist
@@ -1071,6 +1078,7 @@ add twopiz-blocklist 31.135.246.219 -exist
 add twopiz-blocklist 31.148.28.248 -exist
 add twopiz-blocklist 31.154.208.214 -exist
 add twopiz-blocklist 31.162.131.0 -exist
+add twopiz-blocklist 31.163.200.70 -exist
 add twopiz-blocklist 31.171.51.23 -exist
 add twopiz-blocklist 31.173.123.226 -exist
 add twopiz-blocklist 31.181.168.111 -exist
@@ -1195,7 +1203,6 @@ add twopiz-blocklist 35.203.210.8 -exist
 add twopiz-blocklist 35.203.210.29 -exist
 add twopiz-blocklist 35.203.210.47 -exist
 add twopiz-blocklist 35.203.210.51 -exist
-add twopiz-blocklist 35.203.210.71 -exist
 add twopiz-blocklist 35.203.210.78 -exist
 add twopiz-blocklist 35.203.210.109 -exist
 add twopiz-blocklist 35.203.210.128 -exist
@@ -1628,7 +1635,6 @@ add twopiz-blocklist 36.91.28.174 -exist
 add twopiz-blocklist 36.91.45.28 -exist
 add twopiz-blocklist 36.91.94.66 -exist
 add twopiz-blocklist 36.91.182.122 -exist
-add twopiz-blocklist 36.92.32.151 -exist
 add twopiz-blocklist 36.92.144.143 -exist
 add twopiz-blocklist 36.93.10.234 -exist
 add twopiz-blocklist 36.93.73.162 -exist
@@ -1676,11 +1682,11 @@ add twopiz-blocklist 36.230.251.109 -exist
 add twopiz-blocklist 36.232.36.77 -exist
 add twopiz-blocklist 36.233.67.158 -exist
 add twopiz-blocklist 36.233.123.62 -exist
+add twopiz-blocklist 36.233.216.1 -exist
 add twopiz-blocklist 36.234.44.90 -exist
 add twopiz-blocklist 36.234.165.172 -exist
 add twopiz-blocklist 36.234.240.128 -exist
 add twopiz-blocklist 36.236.20.171 -exist
-add twopiz-blocklist 36.250.234.187 -exist
 add twopiz-blocklist 36.253.9.128 -exist
 add twopiz-blocklist 36.255.33.156 -exist
 add twopiz-blocklist 36.255.83.202 -exist
@@ -1745,6 +1751,7 @@ add twopiz-blocklist 37.221.79.10 -exist
 add twopiz-blocklist 37.221.79.38 -exist
 add twopiz-blocklist 37.237.188.219 -exist
 add twopiz-blocklist 38.17.151.106 -exist
+add twopiz-blocklist 38.18.229.209 -exist
 add twopiz-blocklist 38.21.16.40 -exist
 add twopiz-blocklist 38.25.29.46 -exist
 add twopiz-blocklist 38.25.58.174 -exist
@@ -1867,6 +1874,7 @@ add twopiz-blocklist 40.80.202.9 -exist
 add twopiz-blocklist 40.80.203.33 -exist
 add twopiz-blocklist 40.80.203.62 -exist
 add twopiz-blocklist 40.80.203.118 -exist
+add twopiz-blocklist 40.80.203.142 -exist
 add twopiz-blocklist 40.80.203.174 -exist
 add twopiz-blocklist 40.80.203.186 -exist
 add twopiz-blocklist 40.80.203.248 -exist
@@ -1909,7 +1917,6 @@ add twopiz-blocklist 40.119.41.160 -exist
 add twopiz-blocklist 40.119.41.254 -exist
 add twopiz-blocklist 40.119.42.73 -exist
 add twopiz-blocklist 40.119.42.102 -exist
-add twopiz-blocklist 40.119.43.31 -exist
 add twopiz-blocklist 40.119.43.103 -exist
 add twopiz-blocklist 40.119.44.142 -exist
 add twopiz-blocklist 40.119.44.153 -exist
@@ -2009,6 +2016,7 @@ add twopiz-blocklist 40.124.178.137 -exist
 add twopiz-blocklist 40.124.178.148 -exist
 add twopiz-blocklist 40.124.178.159 -exist
 add twopiz-blocklist 40.124.179.181 -exist
+add twopiz-blocklist 40.124.179.236 -exist
 add twopiz-blocklist 40.124.179.244 -exist
 add twopiz-blocklist 40.124.179.246 -exist
 add twopiz-blocklist 40.124.180.19 -exist
@@ -2278,7 +2286,6 @@ add twopiz-blocklist 45.56.109.80 -exist
 add twopiz-blocklist 45.61.186.220 -exist
 add twopiz-blocklist 45.63.4.69 -exist
 add twopiz-blocklist 45.64.81.78 -exist
-add twopiz-blocklist 45.64.132.202 -exist
 add twopiz-blocklist 45.65.189.237 -exist
 add twopiz-blocklist 45.65.224.187 -exist
 add twopiz-blocklist 45.65.227.243 -exist
@@ -2300,6 +2307,7 @@ add twopiz-blocklist 45.79.181.251 -exist
 add twopiz-blocklist 45.79.187.56 -exist
 add twopiz-blocklist 45.79.190.133 -exist
 add twopiz-blocklist 45.79.204.28 -exist
+add twopiz-blocklist 45.79.204.113 -exist
 add twopiz-blocklist 45.79.207.110 -exist
 add twopiz-blocklist 45.79.215.4 -exist
 add twopiz-blocklist 45.79.216.236 -exist
@@ -2320,7 +2328,6 @@ add twopiz-blocklist 45.86.202.91 -exist
 add twopiz-blocklist 45.86.202.92 -exist
 add twopiz-blocklist 45.86.202.95 -exist
 add twopiz-blocklist 45.86.202.221 -exist
-add twopiz-blocklist 45.87.146.106 -exist
 add twopiz-blocklist 45.87.235.59 -exist
 add twopiz-blocklist 45.87.235.160 -exist
 add twopiz-blocklist 45.88.186.236 -exist
@@ -2368,6 +2375,7 @@ add twopiz-blocklist 45.138.12.217 -exist
 add twopiz-blocklist 45.139.104.168 -exist
 add twopiz-blocklist 45.139.104.208 -exist
 add twopiz-blocklist 45.139.252.25 -exist
+add twopiz-blocklist 45.141.215.123 -exist
 add twopiz-blocklist 45.142.34.224 -exist
 add twopiz-blocklist 45.142.132.129 -exist
 add twopiz-blocklist 45.144.212.197 -exist
@@ -2507,6 +2515,7 @@ add twopiz-blocklist 45.180.22.195 -exist
 add twopiz-blocklist 45.181.246.16 -exist
 add twopiz-blocklist 45.184.12.238 -exist
 add twopiz-blocklist 45.184.78.135 -exist
+add twopiz-blocklist 45.184.103.66 -exist
 add twopiz-blocklist 45.184.230.173 -exist
 add twopiz-blocklist 45.185.107.66 -exist
 add twopiz-blocklist 45.186.6.241 -exist
@@ -2611,7 +2620,6 @@ add twopiz-blocklist 46.146.121.101 -exist
 add twopiz-blocklist 46.150.15.242 -exist
 add twopiz-blocklist 46.150.67.229 -exist
 add twopiz-blocklist 46.150.73.66 -exist
-add twopiz-blocklist 46.151.178.14 -exist
 add twopiz-blocklist 46.151.182.3 -exist
 add twopiz-blocklist 46.151.182.191 -exist
 add twopiz-blocklist 46.159.20.57 -exist
@@ -2703,7 +2711,6 @@ add twopiz-blocklist 47.245.140.118 -exist
 add twopiz-blocklist 47.245.142.0 -exist
 add twopiz-blocklist 47.250.43.176 -exist
 add twopiz-blocklist 47.250.55.42 -exist
-add twopiz-blocklist 47.250.80.158 -exist
 add twopiz-blocklist 47.250.81.7 -exist
 add twopiz-blocklist 47.250.92.207 -exist
 add twopiz-blocklist 47.250.120.237 -exist
@@ -2846,6 +2853,7 @@ add twopiz-blocklist 52.146.13.252 -exist
 add twopiz-blocklist 52.146.14.7 -exist
 add twopiz-blocklist 52.165.83.18 -exist
 add twopiz-blocklist 52.165.83.60 -exist
+add twopiz-blocklist 52.165.88.167 -exist
 add twopiz-blocklist 52.178.218.214 -exist
 add twopiz-blocklist 52.180.139.248 -exist
 add twopiz-blocklist 52.180.140.72 -exist
@@ -2904,6 +2912,7 @@ add twopiz-blocklist 57.151.107.202 -exist
 add twopiz-blocklist 57.151.107.218 -exist
 add twopiz-blocklist 57.152.33.198 -exist
 add twopiz-blocklist 57.152.35.71 -exist
+add twopiz-blocklist 57.152.35.85 -exist
 add twopiz-blocklist 57.154.210.72 -exist
 add twopiz-blocklist 57.154.242.227 -exist
 add twopiz-blocklist 58.10.107.161 -exist
@@ -2927,6 +2936,7 @@ add twopiz-blocklist 58.59.233.141 -exist
 add twopiz-blocklist 58.65.169.187 -exist
 add twopiz-blocklist 58.65.210.71 -exist
 add twopiz-blocklist 58.65.210.133 -exist
+add twopiz-blocklist 58.65.210.221 -exist
 add twopiz-blocklist 58.65.211.18 -exist
 add twopiz-blocklist 58.65.223.0 -exist
 add twopiz-blocklist 58.69.106.11 -exist
@@ -3007,6 +3017,7 @@ add twopiz-blocklist 59.125.215.95 -exist
 add twopiz-blocklist 59.127.153.74 -exist
 add twopiz-blocklist 59.144.224.142 -exist
 add twopiz-blocklist 59.145.191.142 -exist
+add twopiz-blocklist 59.173.12.166 -exist
 add twopiz-blocklist 59.176.174.90 -exist
 add twopiz-blocklist 59.180.2.23 -exist
 add twopiz-blocklist 59.182.9.153 -exist
@@ -3050,7 +3061,6 @@ add twopiz-blocklist 61.5.30.222 -exist
 add twopiz-blocklist 61.8.184.200 -exist
 add twopiz-blocklist 61.19.197.42 -exist
 add twopiz-blocklist 61.34.199.21 -exist
-add twopiz-blocklist 61.36.94.75 -exist
 add twopiz-blocklist 61.46.139.41 -exist
 add twopiz-blocklist 61.52.156.48 -exist
 add twopiz-blocklist 61.65.40.236 -exist
@@ -3213,7 +3223,6 @@ add twopiz-blocklist 64.89.163.140 -exist
 add twopiz-blocklist 64.89.163.141 -exist
 add twopiz-blocklist 64.89.163.143 -exist
 add twopiz-blocklist 64.89.163.144 -exist
-add twopiz-blocklist 64.89.163.145 -exist
 add twopiz-blocklist 64.89.163.148 -exist
 add twopiz-blocklist 64.89.163.152 -exist
 add twopiz-blocklist 64.89.163.153 -exist
@@ -3277,7 +3286,6 @@ add twopiz-blocklist 64.205.72.213 -exist
 add twopiz-blocklist 64.205.72.218 -exist
 add twopiz-blocklist 64.205.72.231 -exist
 add twopiz-blocklist 64.205.72.234 -exist
-add twopiz-blocklist 64.205.72.240 -exist
 add twopiz-blocklist 64.205.72.249 -exist
 add twopiz-blocklist 64.205.72.253 -exist
 add twopiz-blocklist 64.225.2.114 -exist
@@ -3436,6 +3444,7 @@ add twopiz-blocklist 66.132.186.159 -exist
 add twopiz-blocklist 66.132.186.161 -exist
 add twopiz-blocklist 66.132.186.175 -exist
 add twopiz-blocklist 66.132.186.182 -exist
+add twopiz-blocklist 66.132.186.183 -exist
 add twopiz-blocklist 66.132.186.185 -exist
 add twopiz-blocklist 66.132.186.190 -exist
 add twopiz-blocklist 66.132.195.32 -exist
@@ -3460,7 +3469,6 @@ add twopiz-blocklist 66.132.195.119 -exist
 add twopiz-blocklist 66.132.195.122 -exist
 add twopiz-blocklist 66.132.195.123 -exist
 add twopiz-blocklist 66.132.195.159 -exist
-add twopiz-blocklist 66.132.195.160 -exist
 add twopiz-blocklist 66.132.195.163 -exist
 add twopiz-blocklist 66.132.195.168 -exist
 add twopiz-blocklist 66.132.195.170 -exist
@@ -3512,6 +3520,7 @@ add twopiz-blocklist 66.132.195.244 -exist
 add twopiz-blocklist 66.132.195.245 -exist
 add twopiz-blocklist 66.132.195.247 -exist
 add twopiz-blocklist 66.132.195.250 -exist
+add twopiz-blocklist 66.132.195.251 -exist
 add twopiz-blocklist 66.132.195.252 -exist
 add twopiz-blocklist 66.132.195.253 -exist
 add twopiz-blocklist 66.132.224.79 -exist
@@ -3589,7 +3598,6 @@ add twopiz-blocklist 68.183.13.109 -exist
 add twopiz-blocklist 68.183.17.234 -exist
 add twopiz-blocklist 68.183.20.110 -exist
 add twopiz-blocklist 68.183.31.4 -exist
-add twopiz-blocklist 68.183.86.88 -exist
 add twopiz-blocklist 68.183.100.80 -exist
 add twopiz-blocklist 68.183.102.237 -exist
 add twopiz-blocklist 68.183.109.251 -exist
@@ -3629,6 +3637,7 @@ add twopiz-blocklist 69.5.169.83 -exist
 add twopiz-blocklist 69.5.169.85 -exist
 add twopiz-blocklist 69.5.169.86 -exist
 add twopiz-blocklist 69.5.169.88 -exist
+add twopiz-blocklist 69.5.169.98 -exist
 add twopiz-blocklist 69.5.169.102 -exist
 add twopiz-blocklist 69.5.169.115 -exist
 add twopiz-blocklist 69.5.169.120 -exist
@@ -3674,8 +3683,8 @@ add twopiz-blocklist 69.138.130.30 -exist
 add twopiz-blocklist 69.140.148.33 -exist
 add twopiz-blocklist 69.158.109.183 -exist
 add twopiz-blocklist 69.160.8.99 -exist
+add twopiz-blocklist 69.164.192.75 -exist
 add twopiz-blocklist 69.164.210.115 -exist
-add twopiz-blocklist 69.164.211.124 -exist
 add twopiz-blocklist 69.164.251.126 -exist
 add twopiz-blocklist 69.165.41.224 -exist
 add twopiz-blocklist 69.172.130.116 -exist
@@ -3685,6 +3694,7 @@ add twopiz-blocklist 69.251.1.152 -exist
 add twopiz-blocklist 70.32.86.195 -exist
 add twopiz-blocklist 70.34.243.157 -exist
 add twopiz-blocklist 70.49.71.152 -exist
+add twopiz-blocklist 70.55.214.148 -exist
 add twopiz-blocklist 70.81.232.168 -exist
 add twopiz-blocklist 70.92.8.125 -exist
 add twopiz-blocklist 70.123.103.229 -exist
@@ -3724,7 +3734,6 @@ add twopiz-blocklist 71.237.40.220 -exist
 add twopiz-blocklist 72.8.196.236 -exist
 add twopiz-blocklist 72.14.187.148 -exist
 add twopiz-blocklist 72.14.189.144 -exist
-add twopiz-blocklist 72.14.190.164 -exist
 add twopiz-blocklist 72.27.155.252 -exist
 add twopiz-blocklist 72.50.0.68 -exist
 add twopiz-blocklist 72.50.0.191 -exist
@@ -3836,6 +3845,7 @@ add twopiz-blocklist 76.65.250.37 -exist
 add twopiz-blocklist 76.82.18.6 -exist
 add twopiz-blocklist 76.82.65.240 -exist
 add twopiz-blocklist 76.91.49.172 -exist
+add twopiz-blocklist 76.91.211.49 -exist
 add twopiz-blocklist 76.93.238.16 -exist
 add twopiz-blocklist 76.95.192.155 -exist
 add twopiz-blocklist 76.108.251.51 -exist
@@ -3877,6 +3887,7 @@ add twopiz-blocklist 77.67.26.49 -exist
 add twopiz-blocklist 77.67.26.51 -exist
 add twopiz-blocklist 77.67.26.56 -exist
 add twopiz-blocklist 77.67.26.64 -exist
+add twopiz-blocklist 77.67.26.67 -exist
 add twopiz-blocklist 77.67.26.70 -exist
 add twopiz-blocklist 77.67.26.74 -exist
 add twopiz-blocklist 77.67.26.75 -exist
@@ -4089,6 +4100,7 @@ add twopiz-blocklist 79.105.152.248 -exist
 add twopiz-blocklist 79.106.125.92 -exist
 add twopiz-blocklist 79.106.125.102 -exist
 add twopiz-blocklist 79.106.151.235 -exist
+add twopiz-blocklist 79.107.114.221 -exist
 add twopiz-blocklist 79.110.128.215 -exist
 add twopiz-blocklist 79.116.233.10 -exist
 add twopiz-blocklist 79.117.193.106 -exist
@@ -4313,7 +4325,6 @@ add twopiz-blocklist 84.54.70.102 -exist
 add twopiz-blocklist 84.54.70.114 -exist
 add twopiz-blocklist 84.54.71.29 -exist
 add twopiz-blocklist 84.54.71.49 -exist
-add twopiz-blocklist 84.54.71.151 -exist
 add twopiz-blocklist 84.54.72.14 -exist
 add twopiz-blocklist 84.54.72.55 -exist
 add twopiz-blocklist 84.54.72.94 -exist
@@ -4342,9 +4353,12 @@ add twopiz-blocklist 85.11.167.246 -exist
 add twopiz-blocklist 85.29.137.56 -exist
 add twopiz-blocklist 85.62.29.213 -exist
 add twopiz-blocklist 85.62.33.188 -exist
+add twopiz-blocklist 85.62.54.182 -exist
 add twopiz-blocklist 85.70.51.53 -exist
+add twopiz-blocklist 85.72.38.157 -exist
 add twopiz-blocklist 85.75.65.251 -exist
 add twopiz-blocklist 85.85.30.167 -exist
+add twopiz-blocklist 85.93.60.45 -exist
 add twopiz-blocklist 85.94.156.95 -exist
 add twopiz-blocklist 85.95.183.45 -exist
 add twopiz-blocklist 85.95.189.83 -exist
@@ -4478,7 +4492,6 @@ add twopiz-blocklist 85.237.46.251 -exist
 add twopiz-blocklist 85.237.203.218 -exist
 add twopiz-blocklist 85.238.106.86 -exist
 add twopiz-blocklist 85.242.4.153 -exist
-add twopiz-blocklist 85.249.0.153 -exist
 add twopiz-blocklist 86.0.221.225 -exist
 add twopiz-blocklist 86.19.124.83 -exist
 add twopiz-blocklist 86.27.50.129 -exist
@@ -4659,7 +4672,6 @@ add twopiz-blocklist 87.236.176.195 -exist
 add twopiz-blocklist 87.236.176.197 -exist
 add twopiz-blocklist 87.236.176.200 -exist
 add twopiz-blocklist 87.236.176.201 -exist
-add twopiz-blocklist 87.236.176.203 -exist
 add twopiz-blocklist 87.236.176.212 -exist
 add twopiz-blocklist 87.236.176.216 -exist
 add twopiz-blocklist 87.236.176.220 -exist
@@ -4704,6 +4716,7 @@ add twopiz-blocklist 88.204.242.214 -exist
 add twopiz-blocklist 88.204.254.198 -exist
 add twopiz-blocklist 88.212.17.123 -exist
 add twopiz-blocklist 88.214.33.188 -exist
+add twopiz-blocklist 88.225.253.143 -exist
 add twopiz-blocklist 88.227.76.179 -exist
 add twopiz-blocklist 88.227.91.230 -exist
 add twopiz-blocklist 88.227.222.158 -exist
@@ -4749,7 +4762,6 @@ add twopiz-blocklist 89.21.67.181 -exist
 add twopiz-blocklist 89.21.67.190 -exist
 add twopiz-blocklist 89.22.123.167 -exist
 add twopiz-blocklist 89.35.130.96 -exist
-add twopiz-blocklist 89.36.181.19 -exist
 add twopiz-blocklist 89.37.155.9 -exist
 add twopiz-blocklist 89.37.172.131 -exist
 add twopiz-blocklist 89.37.172.132 -exist
@@ -4798,6 +4810,7 @@ add twopiz-blocklist 90.105.33.128 -exist
 add twopiz-blocklist 90.110.42.173 -exist
 add twopiz-blocklist 90.127.170.236 -exist
 add twopiz-blocklist 90.158.10.194 -exist
+add twopiz-blocklist 90.159.15.51 -exist
 add twopiz-blocklist 90.188.44.137 -exist
 add twopiz-blocklist 90.188.79.26 -exist
 add twopiz-blocklist 90.188.247.155 -exist
@@ -4805,6 +4818,7 @@ add twopiz-blocklist 90.189.175.95 -exist
 add twopiz-blocklist 90.189.197.140 -exist
 add twopiz-blocklist 90.200.140.190 -exist
 add twopiz-blocklist 90.210.168.153 -exist
+add twopiz-blocklist 90.220.203.67 -exist
 add twopiz-blocklist 91.2.155.51 -exist
 add twopiz-blocklist 91.82.44.230 -exist
 add twopiz-blocklist 91.90.11.40 -exist
@@ -4884,8 +4898,6 @@ add twopiz-blocklist 91.196.152.157 -exist
 add twopiz-blocklist 91.196.152.164 -exist
 add twopiz-blocklist 91.196.152.167 -exist
 add twopiz-blocklist 91.196.152.170 -exist
-add twopiz-blocklist 91.196.152.173 -exist
-add twopiz-blocklist 91.196.152.175 -exist
 add twopiz-blocklist 91.196.152.176 -exist
 add twopiz-blocklist 91.196.152.184 -exist
 add twopiz-blocklist 91.196.152.190 -exist
@@ -4941,8 +4953,10 @@ add twopiz-blocklist 91.225.162.218 -exist
 add twopiz-blocklist 91.225.162.255 -exist
 add twopiz-blocklist 91.227.150.140 -exist
 add twopiz-blocklist 91.229.163.20 -exist
+add twopiz-blocklist 91.230.168.2 -exist
 add twopiz-blocklist 91.230.168.3 -exist
 add twopiz-blocklist 91.230.168.7 -exist
+add twopiz-blocklist 91.230.168.14 -exist
 add twopiz-blocklist 91.230.168.16 -exist
 add twopiz-blocklist 91.230.168.17 -exist
 add twopiz-blocklist 91.230.168.19 -exist
@@ -5097,10 +5111,10 @@ add twopiz-blocklist 92.189.225.181 -exist
 add twopiz-blocklist 92.190.53.91 -exist
 add twopiz-blocklist 92.205.106.188 -exist
 add twopiz-blocklist 92.205.176.4 -exist
+add twopiz-blocklist 92.205.183.36 -exist
 add twopiz-blocklist 92.205.215.210 -exist
 add twopiz-blocklist 92.208.31.108 -exist
 add twopiz-blocklist 92.237.143.65 -exist
-add twopiz-blocklist 92.239.18.244 -exist
 add twopiz-blocklist 92.239.114.124 -exist
 add twopiz-blocklist 92.239.120.34 -exist
 add twopiz-blocklist 92.241.233.255 -exist
@@ -5234,8 +5248,6 @@ add twopiz-blocklist 94.231.206.129 -exist
 add twopiz-blocklist 94.231.206.131 -exist
 add twopiz-blocklist 94.231.206.132 -exist
 add twopiz-blocklist 94.231.206.135 -exist
-add twopiz-blocklist 94.231.206.154 -exist
-add twopiz-blocklist 94.231.206.205 -exist
 add twopiz-blocklist 94.231.206.250 -exist
 add twopiz-blocklist 94.231.206.252 -exist
 add twopiz-blocklist 94.231.206.255 -exist
@@ -5283,6 +5295,7 @@ add twopiz-blocklist 95.55.143.144 -exist
 add twopiz-blocklist 95.55.222.122 -exist
 add twopiz-blocklist 95.58.40.244 -exist
 add twopiz-blocklist 95.66.153.238 -exist
+add twopiz-blocklist 95.66.226.27 -exist
 add twopiz-blocklist 95.71.69.114 -exist
 add twopiz-blocklist 95.79.86.76 -exist
 add twopiz-blocklist 95.79.188.61 -exist
@@ -5495,7 +5508,6 @@ add twopiz-blocklist 102.90.81.58 -exist
 add twopiz-blocklist 102.90.81.113 -exist
 add twopiz-blocklist 102.90.81.209 -exist
 add twopiz-blocklist 102.90.82.141 -exist
-add twopiz-blocklist 102.90.97.3 -exist
 add twopiz-blocklist 102.90.99.80 -exist
 add twopiz-blocklist 102.90.100.183 -exist
 add twopiz-blocklist 102.90.102.151 -exist
@@ -5524,6 +5536,7 @@ add twopiz-blocklist 102.141.50.87 -exist
 add twopiz-blocklist 102.141.50.90 -exist
 add twopiz-blocklist 102.156.51.41 -exist
 add twopiz-blocklist 102.157.233.73 -exist
+add twopiz-blocklist 102.158.67.192 -exist
 add twopiz-blocklist 102.158.80.105 -exist
 add twopiz-blocklist 102.158.85.210 -exist
 add twopiz-blocklist 102.158.86.185 -exist
@@ -5578,6 +5591,7 @@ add twopiz-blocklist 103.22.248.117 -exist
 add twopiz-blocklist 103.24.175.62 -exist
 add twopiz-blocklist 103.25.138.165 -exist
 add twopiz-blocklist 103.26.82.190 -exist
+add twopiz-blocklist 103.26.136.30 -exist
 add twopiz-blocklist 103.28.35.166 -exist
 add twopiz-blocklist 103.29.69.181 -exist
 add twopiz-blocklist 103.29.70.204 -exist
@@ -5620,13 +5634,13 @@ add twopiz-blocklist 103.66.149.153 -exist
 add twopiz-blocklist 103.66.205.105 -exist
 add twopiz-blocklist 103.67.80.222 -exist
 add twopiz-blocklist 103.67.199.209 -exist
-add twopiz-blocklist 103.69.217.107 -exist
 add twopiz-blocklist 103.69.243.106 -exist
 add twopiz-blocklist 103.70.211.92 -exist
 add twopiz-blocklist 103.71.47.49 -exist
 add twopiz-blocklist 103.71.190.223 -exist
 add twopiz-blocklist 103.72.56.236 -exist
 add twopiz-blocklist 103.74.169.87 -exist
+add twopiz-blocklist 103.75.26.146 -exist
 add twopiz-blocklist 103.76.77.6 -exist
 add twopiz-blocklist 103.76.183.173 -exist
 add twopiz-blocklist 103.76.254.10 -exist
@@ -5717,6 +5731,7 @@ add twopiz-blocklist 103.135.63.218 -exist
 add twopiz-blocklist 103.135.252.144 -exist
 add twopiz-blocklist 103.135.252.147 -exist
 add twopiz-blocklist 103.136.160.145 -exist
+add twopiz-blocklist 103.137.65.2 -exist
 add twopiz-blocklist 103.139.5.146 -exist
 add twopiz-blocklist 103.140.130.43 -exist
 add twopiz-blocklist 103.140.180.47 -exist
@@ -5754,6 +5769,7 @@ add twopiz-blocklist 103.157.48.79 -exist
 add twopiz-blocklist 103.157.64.2 -exist
 add twopiz-blocklist 103.157.200.206 -exist
 add twopiz-blocklist 103.158.3.42 -exist
+add twopiz-blocklist 103.158.3.43 -exist
 add twopiz-blocklist 103.158.121.12 -exist
 add twopiz-blocklist 103.158.162.170 -exist
 add twopiz-blocklist 103.158.206.160 -exist
@@ -5929,7 +5945,6 @@ add twopiz-blocklist 104.131.70.32 -exist
 add twopiz-blocklist 104.131.103.142 -exist
 add twopiz-blocklist 104.139.67.173 -exist
 add twopiz-blocklist 104.139.193.49 -exist
-add twopiz-blocklist 104.139.225.205 -exist
 add twopiz-blocklist 104.155.4.43 -exist
 add twopiz-blocklist 104.155.77.13 -exist
 add twopiz-blocklist 104.155.93.26 -exist
@@ -6120,7 +6135,6 @@ add twopiz-blocklist 109.117.125.175 -exist
 add twopiz-blocklist 109.122.201.228 -exist
 add twopiz-blocklist 109.125.177.103 -exist
 add twopiz-blocklist 109.130.207.191 -exist
-add twopiz-blocklist 109.160.32.121 -exist
 add twopiz-blocklist 109.160.32.135 -exist
 add twopiz-blocklist 109.162.203.190 -exist
 add twopiz-blocklist 109.165.78.111 -exist
@@ -6388,6 +6402,7 @@ add twopiz-blocklist 114.7.0.150 -exist
 add twopiz-blocklist 114.12.5.197 -exist
 add twopiz-blocklist 114.12.7.137 -exist
 add twopiz-blocklist 114.25.145.2 -exist
+add twopiz-blocklist 114.27.203.206 -exist
 add twopiz-blocklist 114.32.161.191 -exist
 add twopiz-blocklist 114.32.230.81 -exist
 add twopiz-blocklist 114.33.143.118 -exist
@@ -6472,6 +6487,7 @@ add twopiz-blocklist 115.214.186.243 -exist
 add twopiz-blocklist 115.220.181.88 -exist
 add twopiz-blocklist 115.239.90.67 -exist
 add twopiz-blocklist 115.247.98.142 -exist
+add twopiz-blocklist 116.0.43.234 -exist
 add twopiz-blocklist 116.34.68.92 -exist
 add twopiz-blocklist 116.49.244.155 -exist
 add twopiz-blocklist 116.50.242.2 -exist
@@ -6480,6 +6496,7 @@ add twopiz-blocklist 116.59.29.39 -exist
 add twopiz-blocklist 116.90.227.175 -exist
 add twopiz-blocklist 116.90.227.176 -exist
 add twopiz-blocklist 116.96.44.8 -exist
+add twopiz-blocklist 116.97.243.114 -exist
 add twopiz-blocklist 116.98.79.81 -exist
 add twopiz-blocklist 116.99.173.151 -exist
 add twopiz-blocklist 116.103.230.94 -exist
@@ -6608,7 +6625,6 @@ add twopiz-blocklist 118.91.163.58 -exist
 add twopiz-blocklist 118.92.240.240 -exist
 add twopiz-blocklist 118.95.137.163 -exist
 add twopiz-blocklist 118.96.141.38 -exist
-add twopiz-blocklist 118.97.46.244 -exist
 add twopiz-blocklist 118.97.93.5 -exist
 add twopiz-blocklist 118.100.49.62 -exist
 add twopiz-blocklist 118.101.207.163 -exist
@@ -6654,7 +6670,6 @@ add twopiz-blocklist 119.1.93.240 -exist
 add twopiz-blocklist 119.3.156.87 -exist
 add twopiz-blocklist 119.14.111.84 -exist
 add twopiz-blocklist 119.15.84.13 -exist
-add twopiz-blocklist 119.15.255.3 -exist
 add twopiz-blocklist 119.17.222.94 -exist
 add twopiz-blocklist 119.18.156.86 -exist
 add twopiz-blocklist 119.29.136.166 -exist
@@ -6796,7 +6811,6 @@ add twopiz-blocklist 122.54.105.102 -exist
 add twopiz-blocklist 122.54.143.156 -exist
 add twopiz-blocklist 122.54.173.172 -exist
 add twopiz-blocklist 122.96.28.58 -exist
-add twopiz-blocklist 122.96.28.98 -exist
 add twopiz-blocklist 122.96.28.171 -exist
 add twopiz-blocklist 122.96.48.208 -exist
 add twopiz-blocklist 122.97.137.46 -exist
@@ -6930,7 +6944,6 @@ add twopiz-blocklist 124.29.247.156 -exist
 add twopiz-blocklist 124.31.104.92 -exist
 add twopiz-blocklist 124.31.105.182 -exist
 add twopiz-blocklist 124.31.106.32 -exist
-add twopiz-blocklist 124.31.106.85 -exist
 add twopiz-blocklist 124.31.106.144 -exist
 add twopiz-blocklist 124.31.107.119 -exist
 add twopiz-blocklist 124.40.252.176 -exist
@@ -6941,6 +6954,7 @@ add twopiz-blocklist 124.43.21.94 -exist
 add twopiz-blocklist 124.43.22.224 -exist
 add twopiz-blocklist 124.43.65.60 -exist
 add twopiz-blocklist 124.43.67.149 -exist
+add twopiz-blocklist 124.43.70.243 -exist
 add twopiz-blocklist 124.43.214.27 -exist
 add twopiz-blocklist 124.43.237.158 -exist
 add twopiz-blocklist 124.74.137.62 -exist
@@ -7083,6 +7097,7 @@ add twopiz-blocklist 129.213.151.234 -exist
 add twopiz-blocklist 129.222.109.33 -exist
 add twopiz-blocklist 129.222.109.218 -exist
 add twopiz-blocklist 129.226.82.152 -exist
+add twopiz-blocklist 129.226.95.148 -exist
 add twopiz-blocklist 129.226.207.67 -exist
 add twopiz-blocklist 130.0.32.226 -exist
 add twopiz-blocklist 130.12.115.27 -exist
@@ -7199,6 +7214,7 @@ add twopiz-blocklist 135.136.145.97 -exist
 add twopiz-blocklist 135.233.97.51 -exist
 add twopiz-blocklist 135.233.115.118 -exist
 add twopiz-blocklist 135.233.115.193 -exist
+add twopiz-blocklist 135.237.120.100 -exist
 add twopiz-blocklist 136.0.157.197 -exist
 add twopiz-blocklist 136.0.157.214 -exist
 add twopiz-blocklist 136.0.213.190 -exist
@@ -7211,7 +7227,6 @@ add twopiz-blocklist 136.124.35.137 -exist
 add twopiz-blocklist 136.144.33.233 -exist
 add twopiz-blocklist 136.144.199.45 -exist
 add twopiz-blocklist 136.158.61.63 -exist
-add twopiz-blocklist 136.158.83.223 -exist
 add twopiz-blocklist 136.158.196.194 -exist
 add twopiz-blocklist 136.169.150.46 -exist
 add twopiz-blocklist 136.169.238.189 -exist
@@ -7277,6 +7292,7 @@ add twopiz-blocklist 138.84.137.55 -exist
 add twopiz-blocklist 138.84.137.93 -exist
 add twopiz-blocklist 138.91.106.67 -exist
 add twopiz-blocklist 138.91.106.142 -exist
+add twopiz-blocklist 138.91.106.162 -exist
 add twopiz-blocklist 138.117.14.190 -exist
 add twopiz-blocklist 138.117.15.107 -exist
 add twopiz-blocklist 138.118.152.22 -exist
@@ -7379,6 +7395,7 @@ add twopiz-blocklist 142.91.102.187 -exist
 add twopiz-blocklist 142.93.2.30 -exist
 add twopiz-blocklist 142.93.21.231 -exist
 add twopiz-blocklist 142.93.39.192 -exist
+add twopiz-blocklist 142.93.58.67 -exist
 add twopiz-blocklist 142.93.91.225 -exist
 add twopiz-blocklist 142.93.98.23 -exist
 add twopiz-blocklist 142.93.113.33 -exist
@@ -7403,6 +7420,7 @@ add twopiz-blocklist 142.147.96.125 -exist
 add twopiz-blocklist 142.182.137.218 -exist
 add twopiz-blocklist 142.188.219.118 -exist
 add twopiz-blocklist 142.255.27.109 -exist
+add twopiz-blocklist 143.20.45.230 -exist
 add twopiz-blocklist 143.44.133.127 -exist
 add twopiz-blocklist 143.105.18.36 -exist
 add twopiz-blocklist 143.105.18.180 -exist
@@ -7496,6 +7514,7 @@ add twopiz-blocklist 146.120.251.178 -exist
 add twopiz-blocklist 146.120.251.243 -exist
 add twopiz-blocklist 146.148.22.15 -exist
 add twopiz-blocklist 146.148.119.94 -exist
+add twopiz-blocklist 146.158.15.47 -exist
 add twopiz-blocklist 146.158.86.76 -exist
 add twopiz-blocklist 146.158.94.17 -exist
 add twopiz-blocklist 146.158.94.19 -exist
@@ -7508,6 +7527,7 @@ add twopiz-blocklist 146.190.41.214 -exist
 add twopiz-blocklist 146.190.43.155 -exist
 add twopiz-blocklist 146.190.48.172 -exist
 add twopiz-blocklist 146.190.58.88 -exist
+add twopiz-blocklist 146.190.74.96 -exist
 add twopiz-blocklist 146.190.99.130 -exist
 add twopiz-blocklist 146.190.108.96 -exist
 add twopiz-blocklist 146.190.112.113 -exist
@@ -7637,7 +7657,6 @@ add twopiz-blocklist 150.158.103.7 -exist
 add twopiz-blocklist 150.228.91.129 -exist
 add twopiz-blocklist 150.241.83.103 -exist
 add twopiz-blocklist 151.0.43.252 -exist
-add twopiz-blocklist 151.3.213.26 -exist
 add twopiz-blocklist 151.13.60.4 -exist
 add twopiz-blocklist 151.43.135.148 -exist
 add twopiz-blocklist 151.56.92.103 -exist
@@ -7822,6 +7841,7 @@ add twopiz-blocklist 151.245.151.247 -exist
 add twopiz-blocklist 151.245.151.251 -exist
 add twopiz-blocklist 151.250.76.207 -exist
 add twopiz-blocklist 152.32.81.206 -exist
+add twopiz-blocklist 152.32.138.6 -exist
 add twopiz-blocklist 152.32.138.156 -exist
 add twopiz-blocklist 152.32.140.218 -exist
 add twopiz-blocklist 152.32.142.138 -exist
@@ -7892,6 +7912,7 @@ add twopiz-blocklist 153.117.8.137 -exist
 add twopiz-blocklist 153.117.9.25 -exist
 add twopiz-blocklist 153.117.9.151 -exist
 add twopiz-blocklist 153.117.14.59 -exist
+add twopiz-blocklist 153.117.15.9 -exist
 add twopiz-blocklist 153.117.15.166 -exist
 add twopiz-blocklist 153.117.24.35 -exist
 add twopiz-blocklist 153.117.26.141 -exist
@@ -7957,7 +7978,6 @@ add twopiz-blocklist 154.201.0.65 -exist
 add twopiz-blocklist 154.222.21.108 -exist
 add twopiz-blocklist 154.241.1.206 -exist
 add twopiz-blocklist 154.241.23.218 -exist
-add twopiz-blocklist 154.241.27.145 -exist
 add twopiz-blocklist 154.241.31.76 -exist
 add twopiz-blocklist 154.241.69.46 -exist
 add twopiz-blocklist 154.241.71.213 -exist
@@ -8082,6 +8102,7 @@ add twopiz-blocklist 158.140.180.16 -exist
 add twopiz-blocklist 158.174.19.254 -exist
 add twopiz-blocklist 158.222.90.2 -exist
 add twopiz-blocklist 158.222.90.6 -exist
+add twopiz-blocklist 159.65.25.188 -exist
 add twopiz-blocklist 159.65.75.198 -exist
 add twopiz-blocklist 159.65.106.121 -exist
 add twopiz-blocklist 159.65.130.236 -exist
@@ -8104,6 +8125,7 @@ add twopiz-blocklist 159.89.115.49 -exist
 add twopiz-blocklist 159.89.118.6 -exist
 add twopiz-blocklist 159.89.125.7 -exist
 add twopiz-blocklist 159.89.127.165 -exist
+add twopiz-blocklist 159.89.131.241 -exist
 add twopiz-blocklist 159.89.132.169 -exist
 add twopiz-blocklist 159.89.207.160 -exist
 add twopiz-blocklist 159.89.225.170 -exist
@@ -8129,6 +8151,8 @@ add twopiz-blocklist 159.223.56.250 -exist
 add twopiz-blocklist 159.223.74.96 -exist
 add twopiz-blocklist 159.223.100.233 -exist
 add twopiz-blocklist 159.223.102.181 -exist
+add twopiz-blocklist 159.223.115.194 -exist
+add twopiz-blocklist 159.223.157.182 -exist
 add twopiz-blocklist 159.223.170.69 -exist
 add twopiz-blocklist 159.223.170.115 -exist
 add twopiz-blocklist 159.223.176.155 -exist
@@ -8139,7 +8163,6 @@ add twopiz-blocklist 159.223.189.8 -exist
 add twopiz-blocklist 159.223.190.200 -exist
 add twopiz-blocklist 159.223.194.155 -exist
 add twopiz-blocklist 159.223.206.39 -exist
-add twopiz-blocklist 159.223.207.46 -exist
 add twopiz-blocklist 159.223.211.161 -exist
 add twopiz-blocklist 159.223.217.102 -exist
 add twopiz-blocklist 159.223.227.105 -exist
@@ -8206,9 +8229,12 @@ add twopiz-blocklist 161.35.144.102 -exist
 add twopiz-blocklist 161.35.145.146 -exist
 add twopiz-blocklist 161.35.149.40 -exist
 add twopiz-blocklist 161.35.156.147 -exist
+add twopiz-blocklist 161.35.156.216 -exist
 add twopiz-blocklist 161.35.180.36 -exist
+add twopiz-blocklist 161.35.202.158 -exist
 add twopiz-blocklist 161.35.203.141 -exist
 add twopiz-blocklist 161.35.208.183 -exist
+add twopiz-blocklist 161.35.214.35 -exist
 add twopiz-blocklist 161.35.230.183 -exist
 add twopiz-blocklist 161.49.94.123 -exist
 add twopiz-blocklist 161.49.220.105 -exist
@@ -8299,6 +8325,7 @@ add twopiz-blocklist 164.92.160.151 -exist
 add twopiz-blocklist 164.92.192.148 -exist
 add twopiz-blocklist 164.92.197.210 -exist
 add twopiz-blocklist 164.92.221.65 -exist
+add twopiz-blocklist 164.92.238.239 -exist
 add twopiz-blocklist 164.92.239.234 -exist
 add twopiz-blocklist 164.92.248.94 -exist
 add twopiz-blocklist 164.151.136.50 -exist
@@ -8321,6 +8348,7 @@ add twopiz-blocklist 165.22.47.225 -exist
 add twopiz-blocklist 165.22.48.143 -exist
 add twopiz-blocklist 165.22.54.172 -exist
 add twopiz-blocklist 165.22.56.241 -exist
+add twopiz-blocklist 165.22.65.183 -exist
 add twopiz-blocklist 165.22.75.168 -exist
 add twopiz-blocklist 165.22.80.6 -exist
 add twopiz-blocklist 165.22.104.72 -exist
@@ -8366,6 +8394,7 @@ add twopiz-blocklist 165.227.36.138 -exist
 add twopiz-blocklist 165.227.53.159 -exist
 add twopiz-blocklist 165.227.62.247 -exist
 add twopiz-blocklist 165.227.82.75 -exist
+add twopiz-blocklist 165.227.90.131 -exist
 add twopiz-blocklist 165.227.95.43 -exist
 add twopiz-blocklist 165.227.113.41 -exist
 add twopiz-blocklist 165.227.135.252 -exist
@@ -8396,6 +8425,7 @@ add twopiz-blocklist 167.71.8.90 -exist
 add twopiz-blocklist 167.71.57.167 -exist
 add twopiz-blocklist 167.71.76.18 -exist
 add twopiz-blocklist 167.71.102.95 -exist
+add twopiz-blocklist 167.71.117.96 -exist
 add twopiz-blocklist 167.71.122.214 -exist
 add twopiz-blocklist 167.71.126.211 -exist
 add twopiz-blocklist 167.71.133.68 -exist
@@ -8430,7 +8460,6 @@ add twopiz-blocklist 167.94.146.61 -exist
 add twopiz-blocklist 167.94.146.62 -exist
 add twopiz-blocklist 167.94.146.63 -exist
 add twopiz-blocklist 167.99.47.114 -exist
-add twopiz-blocklist 167.99.68.252 -exist
 add twopiz-blocklist 167.99.101.154 -exist
 add twopiz-blocklist 167.99.105.48 -exist
 add twopiz-blocklist 167.99.136.148 -exist
@@ -8464,6 +8493,7 @@ add twopiz-blocklist 167.172.151.195 -exist
 add twopiz-blocklist 167.172.151.238 -exist
 add twopiz-blocklist 167.172.152.153 -exist
 add twopiz-blocklist 167.172.159.67 -exist
+add twopiz-blocklist 167.172.172.232 -exist
 add twopiz-blocklist 167.172.181.218 -exist
 add twopiz-blocklist 167.172.208.206 -exist
 add twopiz-blocklist 167.172.214.245 -exist
@@ -8478,6 +8508,7 @@ add twopiz-blocklist 167.250.37.7 -exist
 add twopiz-blocklist 167.250.224.57 -exist
 add twopiz-blocklist 167.254.242.38 -exist
 add twopiz-blocklist 168.0.82.187 -exist
+add twopiz-blocklist 168.70.117.77 -exist
 add twopiz-blocklist 168.90.60.241 -exist
 add twopiz-blocklist 168.90.129.177 -exist
 add twopiz-blocklist 168.90.129.179 -exist
@@ -8500,6 +8531,7 @@ add twopiz-blocklist 168.144.170.209 -exist
 add twopiz-blocklist 168.144.171.150 -exist
 add twopiz-blocklist 168.144.174.234 -exist
 add twopiz-blocklist 168.144.191.17 -exist
+add twopiz-blocklist 168.144.215.19 -exist
 add twopiz-blocklist 168.144.242.143 -exist
 add twopiz-blocklist 168.144.244.163 -exist
 add twopiz-blocklist 168.167.39.10 -exist
@@ -8619,15 +8651,14 @@ add twopiz-blocklist 171.250.161.60 -exist
 add twopiz-blocklist 171.253.169.139 -exist
 add twopiz-blocklist 172.56.167.180 -exist
 add twopiz-blocklist 172.58.243.139 -exist
-add twopiz-blocklist 172.59.17.59 -exist
 add twopiz-blocklist 172.81.61.187 -exist
 add twopiz-blocklist 172.104.11.46 -exist
 add twopiz-blocklist 172.104.24.63 -exist
 add twopiz-blocklist 172.104.33.230 -exist
 add twopiz-blocklist 172.104.100.117 -exist
-add twopiz-blocklist 172.104.130.59 -exist
 add twopiz-blocklist 172.104.215.178 -exist
 add twopiz-blocklist 172.104.240.172 -exist
+add twopiz-blocklist 172.105.19.11 -exist
 add twopiz-blocklist 172.105.128.11 -exist
 add twopiz-blocklist 172.105.154.179 -exist
 add twopiz-blocklist 172.105.183.184 -exist
@@ -8645,6 +8676,7 @@ add twopiz-blocklist 172.172.162.167 -exist
 add twopiz-blocklist 172.172.164.67 -exist
 add twopiz-blocklist 172.172.193.24 -exist
 add twopiz-blocklist 172.172.193.90 -exist
+add twopiz-blocklist 172.174.105.210 -exist
 add twopiz-blocklist 172.174.112.144 -exist
 add twopiz-blocklist 172.174.113.188 -exist
 add twopiz-blocklist 172.174.233.58 -exist
@@ -8854,6 +8886,7 @@ add twopiz-blocklist 176.96.191.57 -exist
 add twopiz-blocklist 176.97.36.87 -exist
 add twopiz-blocklist 176.98.92.168 -exist
 add twopiz-blocklist 176.99.122.118 -exist
+add twopiz-blocklist 176.99.138.210 -exist
 add twopiz-blocklist 176.103.14.137 -exist
 add twopiz-blocklist 176.104.177.78 -exist
 add twopiz-blocklist 176.104.242.43 -exist
@@ -8881,6 +8914,7 @@ add twopiz-blocklist 176.116.178.171 -exist
 add twopiz-blocklist 176.116.193.91 -exist
 add twopiz-blocklist 176.117.172.238 -exist
 add twopiz-blocklist 176.117.184.152 -exist
+add twopiz-blocklist 176.118.0.152 -exist
 add twopiz-blocklist 176.118.216.170 -exist
 add twopiz-blocklist 176.118.217.106 -exist
 add twopiz-blocklist 176.119.185.210 -exist
@@ -8920,7 +8954,6 @@ add twopiz-blocklist 176.233.67.86 -exist
 add twopiz-blocklist 176.236.77.180 -exist
 add twopiz-blocklist 176.236.79.238 -exist
 add twopiz-blocklist 177.8.224.238 -exist
-add twopiz-blocklist 177.10.168.98 -exist
 add twopiz-blocklist 177.11.19.218 -exist
 add twopiz-blocklist 177.16.75.45 -exist
 add twopiz-blocklist 177.23.169.153 -exist
@@ -8963,7 +8996,6 @@ add twopiz-blocklist 177.104.199.160 -exist
 add twopiz-blocklist 177.104.203.173 -exist
 add twopiz-blocklist 177.107.183.201 -exist
 add twopiz-blocklist 177.112.236.145 -exist
-add twopiz-blocklist 177.124.171.59 -exist
 add twopiz-blocklist 177.124.171.212 -exist
 add twopiz-blocklist 177.125.93.145 -exist
 add twopiz-blocklist 177.126.45.13 -exist
@@ -9032,6 +9064,7 @@ add twopiz-blocklist 178.79.149.31 -exist
 add twopiz-blocklist 178.83.168.123 -exist
 add twopiz-blocklist 178.126.151.193 -exist
 add twopiz-blocklist 178.126.207.179 -exist
+add twopiz-blocklist 178.128.7.173 -exist
 add twopiz-blocklist 178.128.26.88 -exist
 add twopiz-blocklist 178.128.27.59 -exist
 add twopiz-blocklist 178.128.30.51 -exist
@@ -9043,7 +9076,6 @@ add twopiz-blocklist 178.128.72.99 -exist
 add twopiz-blocklist 178.128.113.229 -exist
 add twopiz-blocklist 178.128.124.233 -exist
 add twopiz-blocklist 178.128.147.121 -exist
-add twopiz-blocklist 178.128.152.226 -exist
 add twopiz-blocklist 178.128.155.113 -exist
 add twopiz-blocklist 178.128.162.75 -exist
 add twopiz-blocklist 178.128.170.186 -exist
@@ -9174,12 +9206,10 @@ add twopiz-blocklist 180.75.181.5 -exist
 add twopiz-blocklist 180.75.254.11 -exist
 add twopiz-blocklist 180.93.63.2 -exist
 add twopiz-blocklist 180.93.74.181 -exist
-add twopiz-blocklist 180.93.113.105 -exist
 add twopiz-blocklist 180.93.195.83 -exist
 add twopiz-blocklist 180.93.230.74 -exist
 add twopiz-blocklist 180.93.253.7 -exist
 add twopiz-blocklist 180.94.179.239 -exist
-add twopiz-blocklist 180.97.218.15 -exist
 add twopiz-blocklist 180.110.144.29 -exist
 add twopiz-blocklist 180.147.86.156 -exist
 add twopiz-blocklist 180.148.4.38 -exist
@@ -9255,7 +9285,6 @@ add twopiz-blocklist 181.21.23.183 -exist
 add twopiz-blocklist 181.23.51.132 -exist
 add twopiz-blocklist 181.23.132.191 -exist
 add twopiz-blocklist 181.24.150.19 -exist
-add twopiz-blocklist 181.24.159.60 -exist
 add twopiz-blocklist 181.25.54.86 -exist
 add twopiz-blocklist 181.26.100.18 -exist
 add twopiz-blocklist 181.26.232.56 -exist
@@ -9609,7 +9638,6 @@ add twopiz-blocklist 183.81.61.125 -exist
 add twopiz-blocklist 183.82.3.153 -exist
 add twopiz-blocklist 183.82.33.90 -exist
 add twopiz-blocklist 183.82.33.207 -exist
-add twopiz-blocklist 183.82.56.120 -exist
 add twopiz-blocklist 183.82.98.78 -exist
 add twopiz-blocklist 183.82.101.154 -exist
 add twopiz-blocklist 183.82.116.206 -exist
@@ -9690,7 +9718,6 @@ add twopiz-blocklist 185.13.159.45 -exist
 add twopiz-blocklist 185.14.102.8 -exist
 add twopiz-blocklist 185.30.32.185 -exist
 add twopiz-blocklist 185.30.203.64 -exist
-add twopiz-blocklist 185.33.236.141 -exist
 add twopiz-blocklist 185.35.11.211 -exist
 add twopiz-blocklist 185.36.81.23 -exist
 add twopiz-blocklist 185.38.219.84 -exist
@@ -9809,8 +9836,6 @@ add twopiz-blocklist 185.223.235.58 -exist
 add twopiz-blocklist 185.223.235.59 -exist
 add twopiz-blocklist 185.226.196.12 -exist
 add twopiz-blocklist 185.226.196.14 -exist
-add twopiz-blocklist 185.226.196.27 -exist
-add twopiz-blocklist 185.226.196.30 -exist
 add twopiz-blocklist 185.226.197.7 -exist
 add twopiz-blocklist 185.226.197.42 -exist
 add twopiz-blocklist 185.226.197.44 -exist
@@ -9968,6 +9993,7 @@ add twopiz-blocklist 186.123.216.94 -exist
 add twopiz-blocklist 186.124.54.194 -exist
 add twopiz-blocklist 186.125.218.161 -exist
 add twopiz-blocklist 186.125.218.164 -exist
+add twopiz-blocklist 186.128.203.56 -exist
 add twopiz-blocklist 186.128.223.3 -exist
 add twopiz-blocklist 186.129.183.252 -exist
 add twopiz-blocklist 186.131.152.171 -exist
@@ -10039,7 +10065,6 @@ add twopiz-blocklist 187.108.15.254 -exist
 add twopiz-blocklist 187.114.123.72 -exist
 add twopiz-blocklist 187.117.45.114 -exist
 add twopiz-blocklist 187.120.25.148 -exist
-add twopiz-blocklist 187.122.126.100 -exist
 add twopiz-blocklist 187.130.75.23 -exist
 add twopiz-blocklist 187.131.205.35 -exist
 add twopiz-blocklist 187.133.51.74 -exist
@@ -10161,7 +10186,6 @@ add twopiz-blocklist 189.6.142.186 -exist
 add twopiz-blocklist 189.12.247.82 -exist
 add twopiz-blocklist 189.20.114.143 -exist
 add twopiz-blocklist 189.20.148.150 -exist
-add twopiz-blocklist 189.27.133.139 -exist
 add twopiz-blocklist 189.28.64.125 -exist
 add twopiz-blocklist 189.28.80.104 -exist
 add twopiz-blocklist 189.28.162.160 -exist
@@ -10286,7 +10310,6 @@ add twopiz-blocklist 190.112.185.2 -exist
 add twopiz-blocklist 190.112.185.13 -exist
 add twopiz-blocklist 190.114.32.189 -exist
 add twopiz-blocklist 190.114.104.91 -exist
-add twopiz-blocklist 190.115.5.17 -exist
 add twopiz-blocklist 190.120.253.175 -exist
 add twopiz-blocklist 190.121.2.133 -exist
 add twopiz-blocklist 190.121.50.95 -exist
@@ -10307,7 +10330,6 @@ add twopiz-blocklist 190.146.212.65 -exist
 add twopiz-blocklist 190.149.214.210 -exist
 add twopiz-blocklist 190.153.6.223 -exist
 add twopiz-blocklist 190.153.22.201 -exist
-add twopiz-blocklist 190.153.45.90 -exist
 add twopiz-blocklist 190.153.80.189 -exist
 add twopiz-blocklist 190.153.82.10 -exist
 add twopiz-blocklist 190.153.105.92 -exist
@@ -10375,7 +10397,6 @@ add twopiz-blocklist 191.115.135.244 -exist
 add twopiz-blocklist 191.125.79.94 -exist
 add twopiz-blocklist 191.187.77.141 -exist
 add twopiz-blocklist 191.205.172.169 -exist
-add twopiz-blocklist 191.210.80.172 -exist
 add twopiz-blocklist 191.217.210.72 -exist
 add twopiz-blocklist 191.217.210.131 -exist
 add twopiz-blocklist 191.217.233.56 -exist
@@ -10424,7 +10445,6 @@ add twopiz-blocklist 192.241.136.190 -exist
 add twopiz-blocklist 192.241.141.43 -exist
 add twopiz-blocklist 192.241.145.130 -exist
 add twopiz-blocklist 192.241.145.237 -exist
-add twopiz-blocklist 192.241.149.211 -exist
 add twopiz-blocklist 192.241.156.186 -exist
 add twopiz-blocklist 192.241.159.197 -exist
 add twopiz-blocklist 192.241.179.235 -exist
@@ -10514,7 +10534,6 @@ add twopiz-blocklist 193.106.56.39 -exist
 add twopiz-blocklist 193.106.171.16 -exist
 add twopiz-blocklist 193.107.107.48 -exist
 add twopiz-blocklist 193.107.107.176 -exist
-add twopiz-blocklist 193.107.177.46 -exist
 add twopiz-blocklist 193.107.177.144 -exist
 add twopiz-blocklist 193.107.177.181 -exist
 add twopiz-blocklist 193.108.56.153 -exist
@@ -10544,7 +10563,7 @@ add twopiz-blocklist 193.176.31.208 -exist
 add twopiz-blocklist 193.176.31.210 -exist
 add twopiz-blocklist 193.176.31.212 -exist
 add twopiz-blocklist 193.176.31.213 -exist
-add twopiz-blocklist 193.176.31.215 -exist
+add twopiz-blocklist 193.176.31.216 -exist
 add twopiz-blocklist 193.176.31.218 -exist
 add twopiz-blocklist 193.176.31.219 -exist
 add twopiz-blocklist 193.176.31.221 -exist
@@ -10893,6 +10912,7 @@ add twopiz-blocklist 196.239.172.43 -exist
 add twopiz-blocklist 196.251.102.78 -exist
 add twopiz-blocklist 197.1.87.152 -exist
 add twopiz-blocklist 197.1.215.176 -exist
+add twopiz-blocklist 197.2.131.98 -exist
 add twopiz-blocklist 197.3.10.38 -exist
 add twopiz-blocklist 197.8.100.169 -exist
 add twopiz-blocklist 197.9.101.238 -exist
@@ -10925,11 +10945,13 @@ add twopiz-blocklist 197.157.233.187 -exist
 add twopiz-blocklist 197.158.6.120 -exist
 add twopiz-blocklist 197.158.6.181 -exist
 add twopiz-blocklist 197.158.13.69 -exist
+add twopiz-blocklist 197.158.15.121 -exist
 add twopiz-blocklist 197.158.19.186 -exist
 add twopiz-blocklist 197.158.19.232 -exist
 add twopiz-blocklist 197.158.28.137 -exist
 add twopiz-blocklist 197.158.34.145 -exist
 add twopiz-blocklist 197.158.37.208 -exist
+add twopiz-blocklist 197.158.41.207 -exist
 add twopiz-blocklist 197.158.42.80 -exist
 add twopiz-blocklist 197.158.42.134 -exist
 add twopiz-blocklist 197.158.55.32 -exist
@@ -10937,6 +10959,7 @@ add twopiz-blocklist 197.158.55.64 -exist
 add twopiz-blocklist 197.158.55.111 -exist
 add twopiz-blocklist 197.158.57.146 -exist
 add twopiz-blocklist 197.158.58.210 -exist
+add twopiz-blocklist 197.158.59.145 -exist
 add twopiz-blocklist 197.158.61.50 -exist
 add twopiz-blocklist 197.158.61.77 -exist
 add twopiz-blocklist 197.158.63.61 -exist
@@ -10980,6 +11003,7 @@ add twopiz-blocklist 198.58.115.196 -exist
 add twopiz-blocklist 198.74.56.135 -exist
 add twopiz-blocklist 198.98.49.52 -exist
 add twopiz-blocklist 198.144.177.253 -exist
+add twopiz-blocklist 198.163.193.59 -exist
 add twopiz-blocklist 198.163.194.103 -exist
 add twopiz-blocklist 198.163.194.111 -exist
 add twopiz-blocklist 198.163.195.20 -exist
@@ -11276,7 +11300,9 @@ add twopiz-blocklist 201.79.62.21 -exist
 add twopiz-blocklist 201.79.86.225 -exist
 add twopiz-blocklist 201.79.91.10 -exist
 add twopiz-blocklist 201.79.98.62 -exist
+add twopiz-blocklist 201.79.103.137 -exist
 add twopiz-blocklist 201.79.152.102 -exist
+add twopiz-blocklist 201.79.152.192 -exist
 add twopiz-blocklist 201.79.154.174 -exist
 add twopiz-blocklist 201.80.249.77 -exist
 add twopiz-blocklist 201.81.0.141 -exist
@@ -11431,6 +11457,7 @@ add twopiz-blocklist 203.28.218.190 -exist
 add twopiz-blocklist 203.30.237.34 -exist
 add twopiz-blocklist 203.32.84.209 -exist
 add twopiz-blocklist 203.55.131.4 -exist
+add twopiz-blocklist 203.81.236.181 -exist
 add twopiz-blocklist 203.82.60.106 -exist
 add twopiz-blocklist 203.83.235.37 -exist
 add twopiz-blocklist 203.92.36.106 -exist
@@ -11459,7 +11486,6 @@ add twopiz-blocklist 203.153.22.49 -exist
 add twopiz-blocklist 203.154.59.156 -exist
 add twopiz-blocklist 203.156.159.66 -exist
 add twopiz-blocklist 203.160.62.109 -exist
-add twopiz-blocklist 203.170.78.234 -exist
 add twopiz-blocklist 203.176.138.108 -exist
 add twopiz-blocklist 203.186.66.210 -exist
 add twopiz-blocklist 203.189.134.85 -exist
@@ -11478,7 +11504,6 @@ add twopiz-blocklist 203.205.47.112 -exist
 add twopiz-blocklist 203.215.174.51 -exist
 add twopiz-blocklist 203.217.120.235 -exist
 add twopiz-blocklist 204.48.24.18 -exist
-add twopiz-blocklist 204.48.27.3 -exist
 add twopiz-blocklist 204.48.27.15 -exist
 add twopiz-blocklist 204.48.27.178 -exist
 add twopiz-blocklist 204.51.36.205 -exist
@@ -11509,7 +11534,6 @@ add twopiz-blocklist 206.189.19.114 -exist
 add twopiz-blocklist 206.189.29.113 -exist
 add twopiz-blocklist 206.189.42.70 -exist
 add twopiz-blocklist 206.189.66.44 -exist
-add twopiz-blocklist 206.189.75.142 -exist
 add twopiz-blocklist 206.189.77.68 -exist
 add twopiz-blocklist 206.189.81.23 -exist
 add twopiz-blocklist 206.189.82.78 -exist
@@ -11538,6 +11562,7 @@ add twopiz-blocklist 207.175.76.72 -exist
 add twopiz-blocklist 207.175.90.150 -exist
 add twopiz-blocklist 207.175.92.250 -exist
 add twopiz-blocklist 207.175.105.95 -exist
+add twopiz-blocklist 207.175.163.91 -exist
 add twopiz-blocklist 207.175.186.109 -exist
 add twopiz-blocklist 207.180.224.110 -exist
 add twopiz-blocklist 207.188.129.228 -exist
@@ -11545,6 +11570,7 @@ add twopiz-blocklist 207.188.161.11 -exist
 add twopiz-blocklist 207.189.6.215 -exist
 add twopiz-blocklist 207.189.6.247 -exist
 add twopiz-blocklist 207.191.167.54 -exist
+add twopiz-blocklist 207.198.120.227 -exist
 add twopiz-blocklist 208.96.66.148 -exist
 add twopiz-blocklist 208.98.50.195 -exist
 add twopiz-blocklist 208.98.50.198 -exist
@@ -11566,6 +11592,7 @@ add twopiz-blocklist 209.38.93.27 -exist
 add twopiz-blocklist 209.38.94.5 -exist
 add twopiz-blocklist 209.38.99.91 -exist
 add twopiz-blocklist 209.38.107.157 -exist
+add twopiz-blocklist 209.38.131.93 -exist
 add twopiz-blocklist 209.38.166.114 -exist
 add twopiz-blocklist 209.54.102.135 -exist
 add twopiz-blocklist 209.97.138.213 -exist
@@ -11611,6 +11638,7 @@ add twopiz-blocklist 211.22.123.145 -exist
 add twopiz-blocklist 211.23.161.79 -exist
 add twopiz-blocklist 211.24.73.200 -exist
 add twopiz-blocklist 211.46.87.99 -exist
+add twopiz-blocklist 211.54.246.6 -exist
 add twopiz-blocklist 211.57.28.143 -exist
 add twopiz-blocklist 211.57.28.185 -exist
 add twopiz-blocklist 211.72.12.139 -exist
@@ -11634,6 +11662,7 @@ add twopiz-blocklist 212.34.243.173 -exist
 add twopiz-blocklist 212.34.243.175 -exist
 add twopiz-blocklist 212.35.160.177 -exist
 add twopiz-blocklist 212.47.137.170 -exist
+add twopiz-blocklist 212.47.140.147 -exist
 add twopiz-blocklist 212.47.144.242 -exist
 add twopiz-blocklist 212.47.146.203 -exist
 add twopiz-blocklist 212.47.149.139 -exist
@@ -11748,7 +11777,6 @@ add twopiz-blocklist 213.230.87.64 -exist
 add twopiz-blocklist 213.230.87.81 -exist
 add twopiz-blocklist 213.230.87.101 -exist
 add twopiz-blocklist 213.230.87.125 -exist
-add twopiz-blocklist 213.230.87.142 -exist
 add twopiz-blocklist 213.230.87.177 -exist
 add twopiz-blocklist 213.230.92.18 -exist
 add twopiz-blocklist 213.230.92.32 -exist
@@ -11807,7 +11835,6 @@ add twopiz-blocklist 216.25.90.68 -exist
 add twopiz-blocklist 216.25.90.69 -exist
 add twopiz-blocklist 216.25.90.71 -exist
 add twopiz-blocklist 216.25.90.72 -exist
-add twopiz-blocklist 216.25.90.74 -exist
 add twopiz-blocklist 216.25.90.81 -exist
 add twopiz-blocklist 216.25.90.84 -exist
 add twopiz-blocklist 216.25.90.86 -exist
@@ -11931,7 +11958,6 @@ add twopiz-blocklist 217.146.80.102 -exist
 add twopiz-blocklist 217.146.80.111 -exist
 add twopiz-blocklist 217.146.80.115 -exist
 add twopiz-blocklist 217.146.80.116 -exist
-add twopiz-blocklist 217.146.80.117 -exist
 add twopiz-blocklist 217.146.80.120 -exist
 add twopiz-blocklist 217.149.188.102 -exist
 add twopiz-blocklist 217.150.39.121 -exist
@@ -11960,7 +11986,6 @@ add twopiz-blocklist 218.21.7.90 -exist
 add twopiz-blocklist 218.33.122.225 -exist
 add twopiz-blocklist 218.56.246.133 -exist
 add twopiz-blocklist 218.72.248.106 -exist
-add twopiz-blocklist 218.85.212.128 -exist
 add twopiz-blocklist 218.87.239.77 -exist
 add twopiz-blocklist 218.93.190.170 -exist
 add twopiz-blocklist 218.145.1.5 -exist
@@ -11970,7 +11995,6 @@ add twopiz-blocklist 218.148.17.156 -exist
 add twopiz-blocklist 218.166.217.122 -exist
 add twopiz-blocklist 218.206.187.6 -exist
 add twopiz-blocklist 218.208.193.197 -exist
-add twopiz-blocklist 218.212.36.95 -exist
 add twopiz-blocklist 218.244.143.162 -exist
 add twopiz-blocklist 218.250.216.222 -exist
 add twopiz-blocklist 219.69.130.223 -exist
@@ -12138,7 +12162,6 @@ add twopiz-blocklist 223.205.221.10 -exist
 add twopiz-blocklist 223.205.247.26 -exist
 add twopiz-blocklist 223.206.223.180 -exist
 add twopiz-blocklist 223.223.202.39 -exist
-add twopiz-blocklist 223.228.3.77 -exist
 add twopiz-blocklist 223.228.117.33 -exist
 add twopiz-blocklist 223.233.81.83 -exist
 add twopiz-blocklist 223.245.13.25 -exist
